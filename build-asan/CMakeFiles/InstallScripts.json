@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Proyectos/CLion/Origo Game Engine/build-asan/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

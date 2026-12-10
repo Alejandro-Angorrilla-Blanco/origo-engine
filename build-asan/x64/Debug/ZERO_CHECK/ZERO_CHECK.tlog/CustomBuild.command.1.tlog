@@ -1,0 +1,10 @@
+^C:\PROYECTOS\CLION\ORIGO GAME ENGINE\BUILD-ASAN\CMAKEFILES\2747C4EAE1535002709FB31401D6F03D\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Proyectos/CLion/Origo Game Engine" "-BC:/Proyectos/CLion/Origo Game Engine/build-asan" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Proyectos/CLion/Origo Game Engine/build-asan/Origo.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

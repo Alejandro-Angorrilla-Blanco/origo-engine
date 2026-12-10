@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Proyectos\CLion\Origo Game Engine\build-asan\CMakeFiles\2747c4eae1535002709fb31401d6f03d\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{98E08849-A69C-36D1-9A51-34AE6D0AF268}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

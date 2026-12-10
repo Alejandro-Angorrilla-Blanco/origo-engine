@@ -1,0 +1,3 @@
+C:/Proyectos/CLion/Origo Game Engine/build-asan/CMakeFiles/Origo_Runtime.dir
+C:/Proyectos/CLion/Origo Game Engine/build-asan/CMakeFiles/ALL_BUILD.dir
+C:/Proyectos/CLion/Origo Game Engine/build-asan/CMakeFiles/ZERO_CHECK.dir

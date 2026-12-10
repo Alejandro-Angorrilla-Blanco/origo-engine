@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scene version="1" dimension="3D">
+	<Entity id="1" name="Main Camera">
+		<Transform position="0 1 -10" rotation="0 0 0" scale="1 1 1"/>
+	</Entity>
+	<Entity id="2" name="Directional Light">
+		<Transform position="0 3 0" rotation="50 -30 0" scale="1 1 1"/>
+	</Entity>
+</Scene>

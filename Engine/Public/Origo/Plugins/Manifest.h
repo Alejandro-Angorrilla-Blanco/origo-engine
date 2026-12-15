@@ -1,13 +1,23 @@
 #ifndef ORIGO_MANIFEST_H
 #define ORIGO_MANIFEST_H
 
+#include <compare>
+#include <cstddef>
 #include <string>
 #include <string_view>
 #include <vector>
 
 namespace Manifest
 {
-    struct Version { int major = 0; int minor = 0; int patch = 0; };
+    struct Version
+    {
+        int major = 0;
+        int minor = 0;
+        int patch = 0;
+
+        // Genera <, <=, >, >=, == y != comparando major, minor y patch por orden
+        auto operator<=>(const Version&) const = default;
+    };
 
     struct Dependency
     {
@@ -35,14 +45,13 @@ namespace Manifest
 
     struct OrderResult
     {
-        std::vector<size_t> order;              // índices de la entrada, en orden de carga
+        std::vector<size_t> order;              // índices de la entrada, en orden de carga; vacío si hay errores
         std::vector<std::string> errors;        // falta dependencia, versión baja, ciclo
         [[nodiscard]] bool Ok() const { return errors.empty(); }
     };
 
     // Versiones
     bool ParseVersion(std::string_view text, Version& out);
-    int Compare(const Version& a, const Version& b);
     std::string ToString(const Version& v);
 
     // Un manifiesto

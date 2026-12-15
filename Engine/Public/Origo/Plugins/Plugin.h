@@ -37,18 +37,4 @@ private:
     State state = State::Discovered;
     std::unique_ptr<Impl> impl;
 };
-
-class PluginManager
-{
-    public:
-    PluginManager();
-    ~PluginManager();
-    PluginManager(const PluginManager&) = delete;
-    PluginManager& operator=(const PluginManager&) = delete;
-    PluginManager(PluginManager&&) = delete;
-    PluginManager& operator=(PluginManager&&) = delete;
-    private:
-    std::vector<std::unique_ptr<Plugin>> plugins;
-};
-
 #endif // ORIGO_PLUGIN_H

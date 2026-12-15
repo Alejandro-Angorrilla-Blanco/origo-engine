@@ -14,6 +14,20 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 option(ORIGO_SANITIZE "Enable ASan + UBSan" OFF)
 option(ORIGO_TSAN "Enable ThreadSanitizer (exclusive with ORIGO_SANITIZE)" OFF)
 
+include(FetchContent)
+
+# SYSTEM: sus headers no pasan por tus -Werror
+FetchContent_Declare(
+        json
+        GIT_REPOSITORY https://github.com/nlohmann/json.git
+        GIT_TAG v3.12.0
+        GIT_SHALLOW TRUE
+        SYSTEM
+)
+
+FetchContent_MakeAvailable(json)
+
+
 # ---- Safety / hardening (se propaga a todo lo que enlace con origo_hardening) ----
 add_library(origo_hardening INTERFACE)
 
@@ -68,7 +82,10 @@ file(GLOB_RECURSE ORIGO_RUNTIME_SOURCES CONFIGURE_DEPENDS
 add_library(OrigoRuntime STATIC ${ORIGO_RUNTIME_SOURCES})
 target_include_directories(OrigoRuntime PUBLIC
         "${CMAKE_CURRENT_SOURCE_DIR}/Engine/Public")
-target_link_libraries(OrigoRuntime PUBLIC origo_hardening)
+target_link_libraries(OrigoRuntime
+        PUBLIC origo_hardening
+        PRIVATE nlohmann_json::nlohmann_json
+)
 
 # ---- OrigoCLI (ejecutable) ----
 file(GLOB_RECURSE ORIGO_CLI_SOURCES CONFIGURE_DEPENDS

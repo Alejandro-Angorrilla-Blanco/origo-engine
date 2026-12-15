@@ -1,19 +1,72 @@
+
+############################################
+# ORIGO GAME ENGINE - GITIGNORE
+############################################
+
+
+############################################
+# CMAKE
+############################################
+
 CMakeLists.txt.user
 CMakeCache.txt
-CMakeFiles
-CMakeScripts
-Testing
+CMakeFiles/
+CMakeScripts/
+Testing/
 Makefile
 cmake_install.cmake
 install_manifest.txt
 compile_commands.json
 CTestTestfile.cmake
 _CPack_Packages/
-_deps
+_deps/
 CMakeUserPresets.json
 
-# Covers JetBrains IDEs: IntelliJ, GoLand, RubyMine, PhpStorm, AppCode, PyCharm, CLion, Android Studio, WebStorm and Rider
-# Reference: https://intellij-support.jetbrains.com/hc/en-us/articles/206544839
+cmake-build-*/
+build/
+Build/
+
+
+############################################
+# VISUAL STUDIO
+############################################
+
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+*.opendb
+*.sdf
+*.opensdf
+*.cache
+
+
+############################################
+# VISUAL STUDIO BUILD OUTPUTS
+############################################
+
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+[Ww]in32/
+[Dd]ebug/
+[Rr]elease/
+out/
+ipch/
+Debug/
+Release/
+
+
+############################################
+# JETBRAINS / CLION / INTELLIJ
+############################################
+
+.idea/
 
 # User-specific stuff
 .idea/**/workspace.xml
@@ -41,64 +94,160 @@ CMakeUserPresets.json
 .idea/**/gradle.xml
 .idea/**/libraries
 
-# Gradle and Maven with auto-import
-# When using Gradle or Maven with auto-import, you should exclude module files,
-# since they will be recreated, and may cause churn.  Uncomment if using
-# auto-import.
-# .idea/artifacts
-# .idea/compiler.xml
-# .idea/jarRepositories.xml
-# .idea/modules.xml
-# .idea/*.iml
-# .idea/modules
-# *.iml
-# *.ipr
-
-# CMake
-cmake-build-*/
-
 # Mongo Explorer plugin
 .idea/**/mongoSettings.xml
-
-# File-based project format
-*.iws
 
 # IntelliJ
 out/
 
-# mpeltonen/sbt-idea plugin
+# IntelliJ plugins
 .idea_modules/
-
-# JIRA plugin
 atlassian-ide-plugin.xml
-
-# Cursive Clojure plugin
 .idea/replstate.xml
-
-# SonarLint plugin
 .idea/sonarlint/
-# see https://community.sonarsource.com/t/is-the-file-idea-idea-idea-sonarlint-xml-intended-to-be-under-source-control/121119
 .idea/sonarlint.xml
 
-# Crashlytics plugin (for Android Studio and IntelliJ)
+# Crashlytics
 com_crashlytics_export_strings.xml
 crashlytics.properties
 crashlytics-build.properties
 fabric.properties
 
-# Editor-based HTTP Client
+# HTTP Client
 .idea/httpRequests
 http-client.private.env.json
 
-# Android Studio 3.1+ serialized cache file
+# Android Studio
 .idea/caches/build_file_checksums.ser
 
-# Apifox Helper cache
+# Apifox
 .idea/.cache/.Apifox_Helper
 .idea/ApifoxUploaderProjectSetting.xml
 
-# GitHub Copilot persisted session migrations, see: https://github.com/microsoft/copilot-intellij-feedback/issues/712#issuecomment-3322062215
+# GitHub Copilot
 .idea/**/copilot.data.migration.*.xml
 
-# Kubernetes Plugin
+# Kubernetes
 .idea/kubernetes/configs/kubeconfig_*
+
+
+############################################
+# COMPILATION / OBJECT FILES
+############################################
+
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.out
+*.app
+*.pdb
+*.ilk
+*.pch
+*.gch
+*.idb
+*.tlog
+*.lastbuildstate
+*.recipe
+*.res
+*.exp
+*.manifest
+
+
+############################################
+# RUST
+############################################
+
+target/
+Cargo.lock.tmp
+
+
+############################################
+# LOGS AND TEMPORARY FILES
+############################################
+
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.old
+*.orig
+*.rej
+*.stackdump
+*.dmp
+
+
+############################################
+# OPERATING SYSTEM
+############################################
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.nfs*
+
+
+############################################
+# GENERATED DOCUMENTATION
+############################################
+
+/docs/html/
+/docs/latex/
+Doxyfile.bak
+
+
+############################################
+# COVERAGE AND PROFILING
+############################################
+
+coverage/
+coverage.xml
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+
+
+############################################
+# GENERATED ASSETS / CACHE
+############################################
+
+.cache/
+.cache-loader/
+.shadercache/
+ShaderCache/
+Temp/
+Intermediate/
+Saved/
+Logs/
+DerivedDataCache/
+
+
+############################################
+# ENVIRONMENT / SECRETS
+############################################
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
